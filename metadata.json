@@ -1,0 +1,6 @@
+{
+  "name": "Day 1 AI Agent Demo",
+  "description": "An interactive full-stack AI Agent workflow simulator built for the Kaggle 5-Day AI Agents Intensive Course.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
